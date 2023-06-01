@@ -2,7 +2,7 @@
 <search>
   <entry>
     <title>Hexo配置参数</title>
-    <url>/2023/06/01/Hexo%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0/</url>
+    <url>/zeerre.github.io/2023/06/01/Hexo%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0/</url>
     <content><![CDATA[<p>网站<br>参数	描述<br>title	网站标题<br>subtitle	网站副标题<br>description	网站描述<br>keywords	网站的关键词。支持多个关键词。<br>author	您的名字<br>language	网站使用的语言。对于简体中文用户来说，使用不同的主题可能需要设置成不同的值，请参考你的主题的文档自行设置，常见的有 zh-Hans和 zh-CN。<br>timezone	网站时区。Hexo 默认使用您电脑的时区。请参考 时区列表 进行设置，如 America&#x2F;New_York, Japan, 和 UTC 。一般的，对于中国大陆地区可以使用 Asia&#x2F;Shanghai。<br>其中，description主要用于SEO，告诉搜索引擎一个关于您站点的简单描述，通常建议在其中包含您网站的关键词。author参数用于主题显示文章的作者。</p>
 <p>网址<br>参数	描述	默认值<br>url	网址, 必须以 http:&#x2F;&#x2F; 或 https:&#x2F;&#x2F; 开头	<br>root	网站根目录	url’s pathname<br>permalink	文章的 永久链接 格式	:year&#x2F;:month&#x2F;:day&#x2F;:title&#x2F;<br>permalink_defaults	永久链接中各部分的默认值	<br>pretty_urls	改写 permalink 的值来美化 URL	<br>pretty_urls.trailing_index	是否在永久链接中保留尾部的 index.html，设置为 false 时去除	true<br>pretty_urls.trailing_html	是否在永久链接中保留尾部的 .html, 设置为 false 时去除 (对尾部的 index.html无效)	true<br>网站存放在子目录<br>如果您的网站存放在子目录中，例如 <a href="http://example.com/blog%EF%BC%8C%E5%88%99%E8%AF%B7%E5%B0%86%E6%82%A8%E7%9A%84">http://example.com/blog，则请将您的</a> url 设为 <a href="http://example.com/blog">http://example.com/blog</a> 并把 root 设为 &#x2F;blog&#x2F;。</p>
 <p>例如：</p>
@@ -80,7 +80,7 @@
   </entry>
   <entry>
     <title>Hello World</title>
-    <url>/2023/06/01/hello-world/</url>
+    <url>/zeerre.github.io/2023/06/01/hello-world/</url>
     <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
 <h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
 

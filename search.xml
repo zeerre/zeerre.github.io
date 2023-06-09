@@ -163,21 +163,6 @@ conda info list
       </tags>
   </entry>
   <entry>
-    <title>HangInThere</title>
-    <url>/2020/12/19/HangInThere/</url>
-    <content><![CDATA[<p><img src="https://img-blog.csdnimg.cn/20201219000658706.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="1"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201219000658664.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="2"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201219000658660.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="3"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201218081104595.jpg#pic_center" alt="logo"></p>
-]]></content>
-      <categories>
-        <category>杂货铺</category>
-      </categories>
-      <tags>
-        <tag>HangInThere</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Hexo博客在多台终端同步管理</title>
     <url>/2020/12/15/Hexo%E5%8D%9A%E5%AE%A2%E5%9C%A8%E5%A4%9A%E5%8F%B0%E7%BB%88%E7%AB%AF%E5%90%8C%E6%AD%A5%E7%AE%A1%E7%90%86/</url>
     <content><![CDATA[<h2 id="Hexo-Github博客在多台终端同步管理"><a href="#Hexo-Github博客在多台终端同步管理" class="headerlink" title="Hexo+Github博客在多台终端同步管理"></a>Hexo+Github博客在多台终端同步管理</h2><p>最近这两天研究Hexo制作个人博客，发现自己放了好长时间的博客系统在一次环境系统升级过后崩溃了，然后决定从零开始。在配置过程中又遇到了这样的问题，在不同的电脑终端同步博客遇到了困难，不能实现要求，然后查找了很多博文和官网的文档，最终找到了解决的办法，在此记录下来以便能帮助有需要的后来人。此方法利用Git管理Hexo产生的文件，实现在不同的电脑上同步（Github）所需的文件，也可以正常的在不同的Hexo环境里进行相应操作，只要在做完之后同步到Github的仓库里即可。下面具体来说说：</p>
@@ -288,6 +273,21 @@ hexo g -d
       </tags>
   </entry>
   <entry>
+    <title>HangInThere</title>
+    <url>/2020/12/19/HangInThere/</url>
+    <content><![CDATA[<p><img src="https://img-blog.csdnimg.cn/20201219000658706.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="1"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201219000658664.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="2"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201219000658660.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="3"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201218081104595.jpg#pic_center" alt="logo"></p>
+]]></content>
+      <categories>
+        <category>杂货铺</category>
+      </categories>
+      <tags>
+        <tag>HangInThere</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>MSYS2配置总结（恢复）</title>
     <url>/2020/04/11/MSYS2%E9%85%8D%E7%BD%AE%E6%80%BB%E7%BB%93-2020-04-11/</url>
     <content><![CDATA[<p><a href="http://www.msys2.org/">MSYS2下载：</a><br>MSYS2是什么？MSYS2 （Minimal SYStem 2） 是一个MSYS的独立改写版本，主要用于 shell 命令行开发环境。同时它也是一个在Cygwin （POSIX 兼容性层） 和 MinGW-w64（从”MinGW-生成”）基础上产生的，追求更好的互操作性的 Windows 软件。MSYS2 是MSYS的一个升级版,准确的说是集成了pacman和Mingw-w64的Cygwin升级版, 提供了bash shell等linux环境、版本控制软件（git&#x2F;hg）和MinGW-w64 工具链。与MSYS最大的区别是移植了 Arch Linux的软件包管理系统 Pacman(其实是与Cygwin的区别)。</p>
@@ -362,6 +362,22 @@ hexo g -d
       </tags>
   </entry>
   <entry>
+    <title>Python 基础知识“切片”回顾</title>
+    <url>/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/</url>
+    <content><![CDATA[<p>好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。</p>
+<h3 id="运算符"><a href="#运算符" class="headerlink" title="运算符"></a>运算符</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a,b,c=20,5,4</span><br><span class="line">print(a-a*b/a//c)</span><br></pre></td></tr></table></figure>
+<p>以上代码快输出结果是什么？</p>
+<p>请在评论区给出结果进行评论。<br>具体做法是不是不用我在说拉呢？<br>直接点击博文主题下方的“valine”，或者点击博文标题，在文末位置就会看到啦！！！<br>哈哈哈，快来参与吧。</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>运算符</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>PS去除图片上的文字</title>
     <url>/2020/12/18/PS%E5%8E%BB%E9%99%A4%E5%9B%BE%E7%89%87%E4%B8%8A%E7%9A%84%E6%96%87%E5%AD%97/</url>
     <content><![CDATA[<p>研究操作系统原理未必不需要Photoshop处理图片，碎片化的记录一下吧，也是当做练练文笔了。今天研究H神的时候做一个博文的logo时，需要一张图片，从网上找到了一张图片，发现有网站的水印logo，要去掉它，操作如下：</p>
@@ -383,6 +399,22 @@ hexo g -d
       </categories>
       <tags>
         <tag>Photoshop</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Python基础小酌</title>
+    <url>/2021/06/27/Python%E5%9F%BA%E7%A1%80%E5%B0%8F%E9%85%8C/</url>
+    <content><![CDATA[<p>Python 变量存储很有意思。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a=(&quot;p&quot;*2)*3</span><br><span class="line">b=(&quot;p&quot;*3)*2</span><br><span class="line">print(a==b)</span><br></pre></td></tr></table></figure>
+<p>以上代码输出什么呢？</p>
+<p>欢迎在评论区回复答案。</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>变量</tag>
       </tags>
   </entry>
   <entry>
@@ -418,22 +450,6 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>Python 基础知识“切片”回顾</title>
-    <url>/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/</url>
-    <content><![CDATA[<p>好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。</p>
-<h3 id="运算符"><a href="#运算符" class="headerlink" title="运算符"></a>运算符</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a,b,c=20,5,4</span><br><span class="line">print(a-a*b/a//c)</span><br></pre></td></tr></table></figure>
-<p>以上代码快输出结果是什么？</p>
-<p>请在评论区给出结果进行评论。<br>具体做法是不是不用我在说拉呢？<br>直接点击博文主题下方的“valine”，或者点击博文标题，在文末位置就会看到啦！！！<br>哈哈哈，快来参与吧。</p>
-]]></content>
-      <categories>
-        <category>Python</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>运算符</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>The &#39;net use&#39; command in Windows</title>
     <url>/2022/10/09/The-net-use-command-in-Windows-md/</url>
     <content><![CDATA[<h2 id="net-use-command"><a href="#net-use-command" class="headerlink" title="net use command"></a>net use command</h2><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">C:\Users\zeerr&gt;net use /help</span><br></pre></td></tr></table></figure>
@@ -448,22 +464,6 @@ hexo g -d
       </categories>
       <tags>
         <tag>net use</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Python基础小酌</title>
-    <url>/2021/06/27/Python%E5%9F%BA%E7%A1%80%E5%B0%8F%E9%85%8C/</url>
-    <content><![CDATA[<p>Python 变量存储很有意思。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a=(&quot;p&quot;*2)*3</span><br><span class="line">b=(&quot;p&quot;*3)*2</span><br><span class="line">print(a==b)</span><br></pre></td></tr></table></figure>
-<p>以上代码输出什么呢？</p>
-<p>欢迎在评论区回复答案。</p>
-]]></content>
-      <categories>
-        <category>Python</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>变量</tag>
       </tags>
   </entry>
   <entry>
@@ -773,15 +773,17 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>随笔</title>
-    <url>/2023/06/01/testing/</url>
-    <content><![CDATA[<p>现在网上太多的毒鸡汤，他告诉你说你想要的，岁月都会给你，但是他没有告诉你想要的岁月，凭什么给你？都说站在风口上，猪都能飞起来。但前提是你得闲站上去，不然，你等风来只吹你？这现实吗？你招风吗？</p>
+    <title>range()函数</title>
+    <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
+    <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
+
+<p>以上代码的输出是什么呢？</p>
 ]]></content>
       <categories>
-        <category>随笔</category>
+        <category>Python</category>
       </categories>
       <tags>
-        <tag>毒鸡汤</tag>
+        <tag>range()</tag>
       </tags>
   </entry>
   <entry>
@@ -796,17 +798,15 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>range()函数</title>
-    <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
-    <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
-
-<p>以上代码的输出是什么呢？</p>
+    <title>随笔</title>
+    <url>/2023/06/01/testing/</url>
+    <content><![CDATA[<p>现在网上太多的毒鸡汤，他告诉你说你想要的，岁月都会给你，但是他没有告诉你想要的岁月，凭什么给你？都说站在风口上，猪都能飞起来。但前提是你得闲站上去，不然，你等风来只吹你？这现实吗？你招风吗？</p>
 ]]></content>
       <categories>
-        <category>Python</category>
+        <category>随笔</category>
       </categories>
       <tags>
-        <tag>range()</tag>
+        <tag>毒鸡汤</tag>
       </tags>
   </entry>
   <entry>
@@ -920,6 +920,38 @@ if __name__==&#39;__main__&#39;:
       </tags>
   </entry>
   <entry>
+    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
+    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
+    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
+<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
+<span id="more"></span>
+
+<p>由上面的提示的信息：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+
+<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>将</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
+
+<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
+<p>修改后的代码片段为：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
+]]></content>
+      <categories>
+        <category>BUG 修理铺</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>交互模式</tag>
+        <tag>编码</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>如何使用sudo命令在Linux中部署超级用户权限（恢复）</title>
     <url>/2018/12/02/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-sudo-%E5%91%BD%E4%BB%A4%E5%9C%A8-Linux-%E4%B8%AD%E9%83%A8%E7%BD%B2%E8%B6%85%E7%BA%A7%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90-2018-12-02/</url>
     <content><![CDATA[<p><strong>sudo</strong> 命令在你想要使用超级权限运行一条临时的命令时非常方便，但是当它不能做到你期望的所有事的时候，你也会遇到一些麻烦。比如说你想在某些日志文件结尾添加一些重要的信息，你可能会尝试这样做：  </p>
@@ -1017,35 +1049,16 @@ Sorry, user nemo is not allowed to execute &#39;/bin/date&#39; as root on butter
       </tags>
   </entry>
   <entry>
-    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
-    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
-    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
-<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
-<span id="more"></span>
-
-<p>由上面的提示的信息：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
-
-<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>将</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
-
-<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
-<p>修改后的代码片段为：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
+    <title>随笔-秋</title>
+    <url>/2021/11/14/%E9%9A%8F%E7%AC%94-%E7%A7%8B/</url>
+    <content><![CDATA[<h2 id="落日余晖-共克时坚"><a href="#落日余晖-共克时坚" class="headerlink" title="落日余晖 共克时坚"></a>落日余晖 共克时坚</h2><p><img src="/img/autumn.jpg" alt="落日"></p>
 ]]></content>
       <categories>
-        <category>BUG 修理铺</category>
+        <category>随笔</category>
       </categories>
       <tags>
-        <tag>Python</tag>
-        <tag>交互模式</tag>
-        <tag>编码</tag>
+        <tag>图床测试</tag>
+        <tag>共克时艰</tag>
       </tags>
   </entry>
   <entry>
@@ -1061,19 +1074,6 @@ Sorry, user nemo is not allowed to execute &#39;/bin/date&#39; as root on butter
       <tags>
         <tag>Windows</tag>
         <tag>Linux</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>随笔-秋</title>
-    <url>/2021/11/14/%E9%9A%8F%E7%AC%94-%E7%A7%8B/</url>
-    <content><![CDATA[<h2 id="落日余晖-共克时坚"><a href="#落日余晖-共克时坚" class="headerlink" title="落日余晖 共克时坚"></a>落日余晖 共克时坚</h2><p><img src="/img/autumn.jpg" alt="落日"></p>
-]]></content>
-      <categories>
-        <category>随笔</category>
-      </categories>
-      <tags>
-        <tag>图床测试</tag>
-        <tag>共克时艰</tag>
       </tags>
   </entry>
   <entry>

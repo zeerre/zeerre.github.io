@@ -1,60 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>Anaconda3无安装源安装</title>
-    <url>/2021/12/06/Anaconda3%E6%97%A0%E5%AE%89%E8%A3%85%E6%BA%90%E5%AE%89%E8%A3%85/</url>
-    <content><![CDATA[<h2 id="Anaconda-安装"><a href="#Anaconda-安装" class="headerlink" title="Anaconda 安装"></a>Anaconda 安装</h2><h3 id="Windows-版本"><a href="#Windows-版本" class="headerlink" title="Windows 版本"></a>Windows 版本</h3><h4 id="清华镜像站下载-Anaconda3"><a href="#清华镜像站下载-Anaconda3" class="headerlink" title="清华镜像站下载 Anaconda3"></a>清华镜像站下载 Anaconda3</h4><p><a href="https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/">下载链接</a></p>
-<h4 id="上海交通大学镜像站下载-Anaconda3"><a href="#上海交通大学镜像站下载-Anaconda3" class="headerlink" title="上海交通大学镜像站下载 Anaconda3"></a>上海交通大学镜像站下载 Anaconda3</h4><p><a href="https://s3.jcloud.sjtu.edu.cn/899a892efef34b1b944a19981040f55b-oss01/anaconda/miniconda/mirror_clone_list.html">下载链接</a></p>
-<h4 id="北京大学开源镜像站下载-Anaconda3"><a href="#北京大学开源镜像站下载-Anaconda3" class="headerlink" title="北京大学开源镜像站下载 Anaconda3"></a>北京大学开源镜像站下载 Anaconda3</h4><p><a href="https://mirrors.pku.edu.cn/anaconda/miniconda/">下载链接</a></p>
-<h4 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h4><p>双击下载的 ***.x86_64.exe** 文件（最好是选择最新版本，若需要特殊版本定位支持的 Python 版本即可），一路回车，默认安装，不提使用细节。</p>
-<span id="more"></span>
-
-<h3 id="Linux-版本"><a href="#Linux-版本" class="headerlink" title="Linux 版本"></a>Linux 版本</h3><p>在所有的 Linux 发行版都可以利用 curl 直接从官网 (<a href="https://repo.anaconda.com/">https://repo.anaconda.com</a>) 下载，然后利用 <strong>bash</strong> 安装。</p>
-<h4 id="下载"><a href="#下载" class="headerlink" title="下载"></a>下载</h4><pre><code>curl https://repo.anaconda.com/archive/Anaconda3-2022.10-Linux-x86_64.sh --output anaconda3-python-linux.sh
-</code></pre>
-<p>这里可以访问<a href="https://repo.anaconda.com/archive">官网</a>查看最新版本，然后在利用 <strong>curl</strong> 下载。</p>
-<h4 id="bash-安装"><a href="#bash-安装" class="headerlink" title="bash 安装"></a>bash 安装</h4><pre><code>bash anaconda3-python-linux.sh
-</code></pre>
-<p>根据提示完成目录选择，生成环境变量等选择，完成安装。</p>
-<h4 id="环境变量设定"><a href="#环境变量设定" class="headerlink" title="环境变量设定"></a>环境变量设定</h4><pre><code>source ~/.bashrc
-</code></pre>
-<h4 id="conda-命令操作"><a href="#conda-命令操作" class="headerlink" title="conda 命令操作"></a>conda 命令操作</h4><pre><code>conda update --all -y
-conda install conda=&quot;最新版本号&quot; #更新 conda 。
-conda create -n &#39;新创建环境名&#39; python=&#39;所需 python 最新版本号&#39; &#39;其他需要的模块,多个利用空格隔开&#39;
-conda env list
-conda info
-conda info list
-...
-</code></pre>
-<h3 id="问题及解决"><a href="#问题及解决" class="headerlink" title="问题及解决"></a>问题及解决</h3><p>但使用过程中是需要及时更新 Anaconda3 的，若不小心弄丢 <code>conda</code>，<br>那就需要注意一些操作细节：</p>
-<p>若要使用 Anaconda3 的软件包，需要切换进 Anaconda3 ，然后利用 <code>conda</code> 命令进行进行操作，不详说。<br>更新时弄丢 <code>conda</code> 多半是没有切换进 Anaconda3 导致，原因很简单，Linux 发行版自带 Python，将<br>Anaconda3 写入环境变量那就会引起冲突，导致 <code>conda</code> “无地姿容”。因此，但凡进行更新或安装等操作时，<br>需要切换进 Anaconda3 然后再进行：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">conda activate ENV_name</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<p>若真的弄丢了 <code>conda</code> 也不要紧，重新安装一下就 OK 了,只是需要加上 <strong>-u</strong> 参数。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">bash anaconda3-python-linux.sh -u</span><br></pre></td></tr></table></figure>
-
-<p>好了，使用中总结经验，记录下来方便后来人和自己。不当之处，敬请指正。</p>
-]]></content>
-      <categories>
-        <category>技术文档</category>
-      </categories>
-      <tags>
-        <tag>Anaconda</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Arch Complete Installation</title>
-    <url>/2022/12/07/Arch-Complete-Installation/</url>
-    <content><![CDATA[]]></content>
-      <categories>
-        <category>OS</category>
-      </categories>
-      <tags>
-        <tag>VMware</tag>
-        <tag>Arch Linux</tag>
-        <tag>command line</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Anaconda+VSCode配置Python开发学习环境</title>
     <url>/2020/12/15/Anaconda-VSCode%E9%85%8D%E7%BD%AEPython%E5%BC%80%E5%8F%91%E5%AD%A6%E4%B9%A0%E7%8E%AF%E5%A2%83/</url>
     <content><![CDATA[<h1 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h1><p>当前，流行语很多，其中“大数据”、“人工智能”、“信息化”、“教育信息化”备受关注，而其核心的工具大多都指向了 <strong>Python</strong>者们程序设计语言，不论是生产环境的开发，还是关乎国计民生的 <strong>教育</strong>，都在向它倾斜。近几年来，教育主管部门更是发布了重磅的政策性的指导意见，可见从事教育的一线工作者掌握这门语言是多么的迫在眉睫，它不仅能提高自身的工作效率，更能在其职业的高度上认识信息社会发展的契机和理论认识，进而引领学习者开阔视野，能够适应当今社会发展，能够对社会发展激发出更加活跃的创造力。本文从一个最最基础的角度，聊一聊 <strong>Python</strong> 学习、开发环境的配置，但更多的偏重于搭建 <strong>Python</strong> 学习环境。</p>
@@ -103,17 +49,57 @@ conda info list
       </tags>
   </entry>
   <entry>
-    <title>C语言的HelloWorld</title>
-    <url>/2021/06/27/C%E8%AF%AD%E8%A8%80%E7%9A%84HelloWorld/</url>
-    <content><![CDATA[<p>本渣从 C 语言起步，多年来接触的编程语言也有一些了，数年前开始接触Python，可以说和 C 语言形成一个鲜明的对比了。不管是 Python 还是 C 语言，个有特点，熟悉并适应其规则就好。本渣想说的是“基础”是任何一门语言的重中之重，不能异想天开，想当然，以后有时间也来回顾回顾 C 语言的基础经典，今天就来个世纪经典：Hello C World!!!</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">#include &quot;stdio.h&quot;</span><br><span class="line"></span><br><span class="line">int main()&#123;</span><br><span class="line">    printf(&quot;Hello C World!!!&quot;);</span><br><span class="line">    return 0;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
-<p>以上代码是其中一种形式，还有其他种吗？在评论区贴上来吧！！！来吧，不要以为其简单的不值一提哈，来，加入吧。</p>
-]]></content>
+    <title>Arch Complete Installation</title>
+    <url>/2022/12/07/Arch-Complete-Installation/</url>
+    <content><![CDATA[]]></content>
       <categories>
-        <category>C/C++</category>
+        <category>OS</category>
       </categories>
       <tags>
-        <tag>Helloworld</tag>
+        <tag>VMware</tag>
+        <tag>Arch Linux</tag>
+        <tag>command line</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Anaconda3无安装源安装</title>
+    <url>/2021/12/06/Anaconda3%E6%97%A0%E5%AE%89%E8%A3%85%E6%BA%90%E5%AE%89%E8%A3%85/</url>
+    <content><![CDATA[<h2 id="Anaconda-安装"><a href="#Anaconda-安装" class="headerlink" title="Anaconda 安装"></a>Anaconda 安装</h2><h3 id="Windows-版本"><a href="#Windows-版本" class="headerlink" title="Windows 版本"></a>Windows 版本</h3><h4 id="清华镜像站下载-Anaconda3"><a href="#清华镜像站下载-Anaconda3" class="headerlink" title="清华镜像站下载 Anaconda3"></a>清华镜像站下载 Anaconda3</h4><p><a href="https://mirrors.tuna.tsinghua.edu.cn/anaconda/archive/">下载链接</a></p>
+<h4 id="上海交通大学镜像站下载-Anaconda3"><a href="#上海交通大学镜像站下载-Anaconda3" class="headerlink" title="上海交通大学镜像站下载 Anaconda3"></a>上海交通大学镜像站下载 Anaconda3</h4><p><a href="https://s3.jcloud.sjtu.edu.cn/899a892efef34b1b944a19981040f55b-oss01/anaconda/miniconda/mirror_clone_list.html">下载链接</a></p>
+<h4 id="北京大学开源镜像站下载-Anaconda3"><a href="#北京大学开源镜像站下载-Anaconda3" class="headerlink" title="北京大学开源镜像站下载 Anaconda3"></a>北京大学开源镜像站下载 Anaconda3</h4><p><a href="https://mirrors.pku.edu.cn/anaconda/miniconda/">下载链接</a></p>
+<h4 id="安装"><a href="#安装" class="headerlink" title="安装"></a>安装</h4><p>双击下载的 ***.x86_64.exe** 文件（最好是选择最新版本，若需要特殊版本定位支持的 Python 版本即可），一路回车，默认安装，不提使用细节。</p>
+<span id="more"></span>
+
+<h3 id="Linux-版本"><a href="#Linux-版本" class="headerlink" title="Linux 版本"></a>Linux 版本</h3><p>在所有的 Linux 发行版都可以利用 curl 直接从官网 (<a href="https://repo.anaconda.com/">https://repo.anaconda.com</a>) 下载，然后利用 <strong>bash</strong> 安装。</p>
+<h4 id="下载"><a href="#下载" class="headerlink" title="下载"></a>下载</h4><pre><code>curl https://repo.anaconda.com/archive/Anaconda3-2022.10-Linux-x86_64.sh --output anaconda3-python-linux.sh
+</code></pre>
+<p>这里可以访问<a href="https://repo.anaconda.com/archive">官网</a>查看最新版本，然后在利用 <strong>curl</strong> 下载。</p>
+<h4 id="bash-安装"><a href="#bash-安装" class="headerlink" title="bash 安装"></a>bash 安装</h4><pre><code>bash anaconda3-python-linux.sh
+</code></pre>
+<p>根据提示完成目录选择，生成环境变量等选择，完成安装。</p>
+<h4 id="环境变量设定"><a href="#环境变量设定" class="headerlink" title="环境变量设定"></a>环境变量设定</h4><pre><code>source ~/.bashrc
+</code></pre>
+<h4 id="conda-命令操作"><a href="#conda-命令操作" class="headerlink" title="conda 命令操作"></a>conda 命令操作</h4><pre><code>conda update --all -y
+conda install conda=&quot;最新版本号&quot; #更新 conda 。
+conda create -n &#39;新创建环境名&#39; python=&#39;所需 python 最新版本号&#39; &#39;其他需要的模块,多个利用空格隔开&#39;
+conda env list
+conda info
+conda info list
+...
+</code></pre>
+<h3 id="问题及解决"><a href="#问题及解决" class="headerlink" title="问题及解决"></a>问题及解决</h3><p>但使用过程中是需要及时更新 Anaconda3 的，若不小心弄丢 <code>conda</code>，<br>那就需要注意一些操作细节：</p>
+<p>若要使用 Anaconda3 的软件包，需要切换进 Anaconda3 ，然后利用 <code>conda</code> 命令进行进行操作，不详说。<br>更新时弄丢 <code>conda</code> 多半是没有切换进 Anaconda3 导致，原因很简单，Linux 发行版自带 Python，将<br>Anaconda3 写入环境变量那就会引起冲突，导致 <code>conda</code> “无地姿容”。因此，但凡进行更新或安装等操作时，<br>需要切换进 Anaconda3 然后再进行：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">conda activate ENV_name</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>若真的弄丢了 <code>conda</code> 也不要紧，重新安装一下就 OK 了,只是需要加上 <strong>-u</strong> 参数。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">bash anaconda3-python-linux.sh -u</span><br></pre></td></tr></table></figure>
+
+<p>好了，使用中总结经验，记录下来方便后来人和自己。不当之处，敬请指正。</p>
+]]></content>
+      <categories>
+        <category>技术文档</category>
+      </categories>
+      <tags>
+        <tag>Anaconda</tag>
       </tags>
   </entry>
   <entry>
@@ -153,6 +139,20 @@ conda info list
       </tags>
   </entry>
   <entry>
+    <title>C语言的HelloWorld</title>
+    <url>/2021/06/27/C%E8%AF%AD%E8%A8%80%E7%9A%84HelloWorld/</url>
+    <content><![CDATA[<p>本渣从 C 语言起步，多年来接触的编程语言也有一些了，数年前开始接触Python，可以说和 C 语言形成一个鲜明的对比了。不管是 Python 还是 C 语言，个有特点，熟悉并适应其规则就好。本渣想说的是“基础”是任何一门语言的重中之重，不能异想天开，想当然，以后有时间也来回顾回顾 C 语言的基础经典，今天就来个世纪经典：Hello C World!!!</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">#include &quot;stdio.h&quot;</span><br><span class="line"></span><br><span class="line">int main()&#123;</span><br><span class="line">    printf(&quot;Hello C World!!!&quot;);</span><br><span class="line">    return 0;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+<p>以上代码是其中一种形式，还有其他种吗？在评论区贴上来吧！！！来吧，不要以为其简单的不值一提哈，来，加入吧。</p>
+]]></content>
+      <categories>
+        <category>C/C++</category>
+      </categories>
+      <tags>
+        <tag>Helloworld</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>GitHub博客调试中</title>
     <url>/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/</url>
     <content><![CDATA[<p>加油啊，让技术无国界，让政治在技术中无所作为。</p>
@@ -160,21 +160,6 @@ conda info list
       <tags>
         <tag>Python</tag>
         <tag>Basics</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>HangInThere</title>
-    <url>/2020/12/19/HangInThere/</url>
-    <content><![CDATA[<p><img src="https://img-blog.csdnimg.cn/20201219000658706.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="1"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201219000658664.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="2"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201219000658660.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="3"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201218081104595.jpg#pic_center" alt="logo"></p>
-]]></content>
-      <categories>
-        <category>杂货铺</category>
-      </categories>
-      <tags>
-        <tag>HangInThere</tag>
       </tags>
   </entry>
   <entry>
@@ -288,6 +273,21 @@ hexo g -d
       </tags>
   </entry>
   <entry>
+    <title>HangInThere</title>
+    <url>/2020/12/19/HangInThere/</url>
+    <content><![CDATA[<p><img src="https://img-blog.csdnimg.cn/20201219000658706.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="1"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201219000658664.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="2"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201219000658660.jpg?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="3"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201218081104595.jpg#pic_center" alt="logo"></p>
+]]></content>
+      <categories>
+        <category>杂货铺</category>
+      </categories>
+      <tags>
+        <tag>HangInThere</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>MSYS2配置总结（恢复）</title>
     <url>/2020/04/11/MSYS2%E9%85%8D%E7%BD%AE%E6%80%BB%E7%BB%93-2020-04-11/</url>
     <content><![CDATA[<p><a href="http://www.msys2.org/">MSYS2下载：</a><br>MSYS2是什么？MSYS2 （Minimal SYStem 2） 是一个MSYS的独立改写版本，主要用于 shell 命令行开发环境。同时它也是一个在Cygwin （POSIX 兼容性层） 和 MinGW-w64（从”MinGW-生成”）基础上产生的，追求更好的互操作性的 Windows 软件。MSYS2 是MSYS的一个升级版,准确的说是集成了pacman和Mingw-w64的Cygwin升级版, 提供了bash shell等linux环境、版本控制软件（git&#x2F;hg）和MinGW-w64 工具链。与MSYS最大的区别是移植了 Arch Linux的软件包管理系统 Pacman(其实是与Cygwin的区别)。</p>
@@ -386,22 +386,6 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>Python基础小酌</title>
-    <url>/2021/06/27/Python%E5%9F%BA%E7%A1%80%E5%B0%8F%E9%85%8C/</url>
-    <content><![CDATA[<p>Python 变量存储很有意思。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a=(&quot;p&quot;*2)*3</span><br><span class="line">b=(&quot;p&quot;*3)*2</span><br><span class="line">print(a==b)</span><br></pre></td></tr></table></figure>
-<p>以上代码输出什么呢？</p>
-<p>欢迎在评论区回复答案。</p>
-]]></content>
-      <categories>
-        <category>Python</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>变量</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Python 基础知识“切片”回顾</title>
     <url>/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/</url>
     <content><![CDATA[<p>好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。</p>
@@ -415,6 +399,22 @@ hexo g -d
       <tags>
         <tag>Python</tag>
         <tag>运算符</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Python基础小酌</title>
+    <url>/2021/06/27/Python%E5%9F%BA%E7%A1%80%E5%B0%8F%E9%85%8C/</url>
+    <content><![CDATA[<p>Python 变量存储很有意思。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a=(&quot;p&quot;*2)*3</span><br><span class="line">b=(&quot;p&quot;*3)*2</span><br><span class="line">print(a==b)</span><br></pre></td></tr></table></figure>
+<p>以上代码输出什么呢？</p>
+<p>欢迎在评论区回复答案。</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>变量</tag>
       </tags>
   </entry>
   <entry>
@@ -464,92 +464,6 @@ hexo g -d
       </categories>
       <tags>
         <tag>net use</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>VMware 安装 Arch Linux</title>
-    <url>/2021/10/25/VMware-%E5%AE%89%E8%A3%85-Arch-Linux/</url>
-    <content><![CDATA[<p>这里只记录在虚拟机中安装过程，至于 VMware 就不在赘述了。需要说明一点的是需要配置虚拟机高级选项的“固件类型”为 “UEFI”。</p>
-<span id="more"></span>
-
-<h2 id="安装准备"><a href="#安装准备" class="headerlink" title="安装准备"></a>安装准备</h2><p>下载 Arch Linux ISO 添加到 VMware 启动项，启动安装。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">root@archiso ~ #</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h3 id="验证启动模式"><a href="#验证启动模式" class="headerlink" title="验证启动模式"></a>验证启动模式</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">ls /sys/firmware/efi/efivars</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h3 id="添加网络"><a href="#添加网络" class="headerlink" title="添加网络"></a>添加网络</h3><p>VMware 初始开启网络链接状态 （NAT)</p>
-<h3 id="更新系统时间"><a href="#更新系统时间" class="headerlink" title="更新系统时间"></a>更新系统时间</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">timedatectl set-ntp true</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h3 id="建立硬盘分区"><a href="#建立硬盘分区" class="headerlink" title="建立硬盘分区"></a>建立硬盘分区</h3><p>所选为 GPT&#x2F;UEFI 模式，故只分 EFI , swap 和 &#x2F; 对应分区为 &#x2F;dev&#x2F;sda1 , &#x2F;dev&#x2F;sda2 ,&#x2F;dev&#x2F;sda3 。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">cfdisk /dev/sda</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>格式化分区：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">mkfs.fat -F32 /dev/sda1</span><br><span class="line">mkswap /dev/sda2 -L Swap</span><br><span class="line">mkfs.ext4 /dev/sda3</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h3 id="挂在分区"><a href="#挂在分区" class="headerlink" title="挂在分区"></a>挂在分区</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">mount /dev/sda3 /mnt</span><br><span class="line">mkdir -p /mnt/boot/efi</span><br><span class="line">mount /dev/sda1 /mnt/boot/efi</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h2 id="安装基本系统"><a href="#安装基本系统" class="headerlink" title="安装基本系统"></a>安装基本系统</h2><h3 id="配置镜像源"><a href="#配置镜像源" class="headerlink" title="配置镜像源"></a>配置镜像源</h3><p>打开文件并将 <code>Server = https://mirrors.tuna.tsinghua.edu.cn/archlinux/$repo/os/$arch</code> 添加到地址列的第一行。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">vim /etc/pacman.d/mirrorlist</span><br></pre></td></tr></table></figure>
-
-<h3 id="基本系统安装"><a href="#基本系统安装" class="headerlink" title="基本系统安装"></a>基本系统安装</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">pacstrap  -i /mnt base base-devel linux linux-firmware vim dhcpcd openssh net-tools xfsprogs man</span><br></pre></td></tr></table></figure>
-<p>一路默认回车就好。</p>
-<h3 id="生成-fstab-文件"><a href="#生成-fstab-文件" class="headerlink" title="生成 fstab 文件"></a>生成 fstab 文件</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">genfstab -U /mnt &gt;&gt; /mnt/etc/fstab </span><br></pre></td></tr></table></figure>
-
-<h2 id="切换到新系统"><a href="#切换到新系统" class="headerlink" title="切换到新系统"></a>切换到新系统</h2><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">arch-chroot /mnt /bin/bash</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<h3 id="配置时区"><a href="#配置时区" class="headerlink" title="配置时区"></a>配置时区</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime</span><br><span class="line">hwclock --systohc</span><br></pre></td></tr></table></figure>
-
-<h3 id="配置本地-locale"><a href="#配置本地-locale" class="headerlink" title="配置本地 locale"></a>配置本地 locale</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">vim /etc/locale.gen</span><br></pre></td></tr></table></figure>
-<p>将 <code>en_US.UTF-8</code> 和 <code>zh_CN&gt;UTF-8</code> 前 ”#“ 删除。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">locale-gen</span><br><span class="line">echo LANG=en_US.UTF-8 &gt; /etc/locale.conf</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-<h3 id="配置网络"><a href="#配置网络" class="headerlink" title="配置网络"></a>配置网络</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">systemctl enable dhcpcd.service</span><br></pre></td></tr></table></figure>
-
-<h3 id="用户配置"><a href="#用户配置" class="headerlink" title="用户配置"></a>用户配置</h3><p>root 用户密码配置，添加新用户</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">passwd</span><br><span class="line">useradd -m -G wheel -s /bin/bash username</span><br><span class="line">passwd username</span><br><span class="line">visudo</span><br></pre></td></tr></table></figure>
-
-<p>修改 &#x2F;etc&#x2F;sudoers, 将 ”# %wheel ALL&#x3D;(ALL) ALL” 中的 “#” 删除</p>
-<h3 id="安装引导"><a href="#安装引导" class="headerlink" title="安装引导"></a>安装引导</h3><p>因为采用 GPT&#x2F;UEFI 模式，故只安装 grub 和 efibootmgr。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">pacman -S grub efibootmgr</span><br></pre></td></tr></table></figure>
-<p>安装 EFI 中,<code>sda</code> 后不要加编号。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">grub-install --recheck /dev/sda</span><br></pre></td></tr></table></figure>
-<p>生成 grub 文件</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">grub-mkconfig -o /boot/grub/grub.cfg</span><br></pre></td></tr></table></figure>
-<h3 id="重启系统"><a href="#重启系统" class="headerlink" title="重启系统"></a>重启系统</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">exit</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure>
-
-<h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>Arch Linux 的安装还算简单，不过安装桌面我觉得就没的必要了，接下来要研究 <code>gentoo</code> ，感觉比较烧脑，桌面就在这里在研究吧。<br>gentoo 真心不好弄，慢慢来，不管花多少时间一定要啃下来。</p>
-]]></content>
-      <categories>
-        <category>OS</category>
-      </categories>
-      <tags>
-        <tag>VMware</tag>
-        <tag>Arch Linux</tag>
-        <tag>command line</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Hello World</title>
-    <url>/2023/06/01/hello-world/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<span id="more"></span>
-
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
       </tags>
   </entry>
   <entry>
@@ -657,43 +571,6 @@ hexo g -d
       <tags>
         <tag>Arch Linux</tag>
         <tag>gentoo</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>range()函数</title>
-    <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
-    <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
-
-<p>以上代码的输出是什么呢？</p>
-]]></content>
-      <categories>
-        <category>Python</category>
-      </categories>
-      <tags>
-        <tag>range()</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>随笔</title>
-    <url>/2023/06/01/testing/</url>
-    <content><![CDATA[<p>现在网上太多的毒鸡汤，他告诉你说你想要的，岁月都会给你，但是他没有告诉你想要的岁月，凭什么给你？都说站在风口上，猪都能飞起来。但前提是你得闲站上去，不然，你等风来只吹你？这现实吗？你招风吗？</p>
-]]></content>
-      <categories>
-        <category>随笔</category>
-      </categories>
-      <tags>
-        <tag>毒鸡汤</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>tired!</title>
-    <url>/2022/10/13/tired/</url>
-    <content><![CDATA[<h3 id="Tired"><a href="#Tired" class="headerlink" title="Tired!"></a>Tired!</h3>]]></content>
-      <categories>
-        <category>english</category>
-      </categories>
-      <tags>
-        <tag>tired</tag>
       </tags>
   </entry>
   <entry>
@@ -810,6 +687,129 @@ hexo g -d
       </tags>
   </entry>
   <entry>
+    <title>VMware 安装 Arch Linux</title>
+    <url>/2021/10/25/VMware-%E5%AE%89%E8%A3%85-Arch-Linux/</url>
+    <content><![CDATA[<p>这里只记录在虚拟机中安装过程，至于 VMware 就不在赘述了。需要说明一点的是需要配置虚拟机高级选项的“固件类型”为 “UEFI”。</p>
+<span id="more"></span>
+
+<h2 id="安装准备"><a href="#安装准备" class="headerlink" title="安装准备"></a>安装准备</h2><p>下载 Arch Linux ISO 添加到 VMware 启动项，启动安装。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">root@archiso ~ #</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h3 id="验证启动模式"><a href="#验证启动模式" class="headerlink" title="验证启动模式"></a>验证启动模式</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">ls /sys/firmware/efi/efivars</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h3 id="添加网络"><a href="#添加网络" class="headerlink" title="添加网络"></a>添加网络</h3><p>VMware 初始开启网络链接状态 （NAT)</p>
+<h3 id="更新系统时间"><a href="#更新系统时间" class="headerlink" title="更新系统时间"></a>更新系统时间</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line"></span><br><span class="line">timedatectl set-ntp true</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h3 id="建立硬盘分区"><a href="#建立硬盘分区" class="headerlink" title="建立硬盘分区"></a>建立硬盘分区</h3><p>所选为 GPT&#x2F;UEFI 模式，故只分 EFI , swap 和 &#x2F; 对应分区为 &#x2F;dev&#x2F;sda1 , &#x2F;dev&#x2F;sda2 ,&#x2F;dev&#x2F;sda3 。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">cfdisk /dev/sda</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>格式化分区：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">mkfs.fat -F32 /dev/sda1</span><br><span class="line">mkswap /dev/sda2 -L Swap</span><br><span class="line">mkfs.ext4 /dev/sda3</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h3 id="挂在分区"><a href="#挂在分区" class="headerlink" title="挂在分区"></a>挂在分区</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">mount /dev/sda3 /mnt</span><br><span class="line">mkdir -p /mnt/boot/efi</span><br><span class="line">mount /dev/sda1 /mnt/boot/efi</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h2 id="安装基本系统"><a href="#安装基本系统" class="headerlink" title="安装基本系统"></a>安装基本系统</h2><h3 id="配置镜像源"><a href="#配置镜像源" class="headerlink" title="配置镜像源"></a>配置镜像源</h3><p>打开文件并将 <code>Server = https://mirrors.tuna.tsinghua.edu.cn/archlinux/$repo/os/$arch</code> 添加到地址列的第一行。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">vim /etc/pacman.d/mirrorlist</span><br></pre></td></tr></table></figure>
+
+<h3 id="基本系统安装"><a href="#基本系统安装" class="headerlink" title="基本系统安装"></a>基本系统安装</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">pacstrap  -i /mnt base base-devel linux linux-firmware vim dhcpcd openssh net-tools xfsprogs man</span><br></pre></td></tr></table></figure>
+<p>一路默认回车就好。</p>
+<h3 id="生成-fstab-文件"><a href="#生成-fstab-文件" class="headerlink" title="生成 fstab 文件"></a>生成 fstab 文件</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">genfstab -U /mnt &gt;&gt; /mnt/etc/fstab </span><br></pre></td></tr></table></figure>
+
+<h2 id="切换到新系统"><a href="#切换到新系统" class="headerlink" title="切换到新系统"></a>切换到新系统</h2><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">arch-chroot /mnt /bin/bash</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<h3 id="配置时区"><a href="#配置时区" class="headerlink" title="配置时区"></a>配置时区</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime</span><br><span class="line">hwclock --systohc</span><br></pre></td></tr></table></figure>
+
+<h3 id="配置本地-locale"><a href="#配置本地-locale" class="headerlink" title="配置本地 locale"></a>配置本地 locale</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">vim /etc/locale.gen</span><br></pre></td></tr></table></figure>
+<p>将 <code>en_US.UTF-8</code> 和 <code>zh_CN&gt;UTF-8</code> 前 ”#“ 删除。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">locale-gen</span><br><span class="line">echo LANG=en_US.UTF-8 &gt; /etc/locale.conf</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h3 id="配置网络"><a href="#配置网络" class="headerlink" title="配置网络"></a>配置网络</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">systemctl enable dhcpcd.service</span><br></pre></td></tr></table></figure>
+
+<h3 id="用户配置"><a href="#用户配置" class="headerlink" title="用户配置"></a>用户配置</h3><p>root 用户密码配置，添加新用户</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">passwd</span><br><span class="line">useradd -m -G wheel -s /bin/bash username</span><br><span class="line">passwd username</span><br><span class="line">visudo</span><br></pre></td></tr></table></figure>
+
+<p>修改 &#x2F;etc&#x2F;sudoers, 将 ”# %wheel ALL&#x3D;(ALL) ALL” 中的 “#” 删除</p>
+<h3 id="安装引导"><a href="#安装引导" class="headerlink" title="安装引导"></a>安装引导</h3><p>因为采用 GPT&#x2F;UEFI 模式，故只安装 grub 和 efibootmgr。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">pacman -S grub efibootmgr</span><br></pre></td></tr></table></figure>
+<p>安装 EFI 中,<code>sda</code> 后不要加编号。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">grub-install --recheck /dev/sda</span><br></pre></td></tr></table></figure>
+<p>生成 grub 文件</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">grub-mkconfig -o /boot/grub/grub.cfg</span><br></pre></td></tr></table></figure>
+<h3 id="重启系统"><a href="#重启系统" class="headerlink" title="重启系统"></a>重启系统</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">exit</span><br><span class="line">reboot</span><br></pre></td></tr></table></figure>
+
+<h2 id="小结"><a href="#小结" class="headerlink" title="小结"></a>小结</h2><p>Arch Linux 的安装还算简单，不过安装桌面我觉得就没的必要了，接下来要研究 <code>gentoo</code> ，感觉比较烧脑，桌面就在这里在研究吧。<br>gentoo 真心不好弄，慢慢来，不管花多少时间一定要啃下来。</p>
+]]></content>
+      <categories>
+        <category>OS</category>
+      </categories>
+      <tags>
+        <tag>VMware</tag>
+        <tag>Arch Linux</tag>
+        <tag>command line</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Hello World</title>
+    <url>/2023/06/01/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<span id="more"></span>
+
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>range()函数</title>
+    <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
+    <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
+
+<p>以上代码的输出是什么呢？</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>range()</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>随笔</title>
+    <url>/2023/06/01/testing/</url>
+    <content><![CDATA[<p>现在网上太多的毒鸡汤，他告诉你说你想要的，岁月都会给你，但是他没有告诉你想要的岁月，凭什么给你？都说站在风口上，猪都能飞起来。但前提是你得闲站上去，不然，你等风来只吹你？这现实吗？你招风吗？</p>
+]]></content>
+      <categories>
+        <category>随笔</category>
+      </categories>
+      <tags>
+        <tag>毒鸡汤</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>tired!</title>
+    <url>/2022/10/13/tired/</url>
+    <content><![CDATA[<h3 id="Tired"><a href="#Tired" class="headerlink" title="Tired!"></a>Tired!</h3>]]></content>
+      <categories>
+        <category>english</category>
+      </categories>
+      <tags>
+        <tag>tired</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>下载利器IDM</title>
     <url>/2020/12/18/%E4%B8%8B%E8%BD%BD%E5%88%A9%E5%99%A8IDM/</url>
     <content><![CDATA[<p>分享一个下载利器 <a href="https://pan.baidu.com/s/1oz2Nqg8LR-NzvA9c8sx7Rw"><strong>IDM</strong></a> 提取码：cl6f。</p>
@@ -859,38 +859,6 @@ if __name__==&#39;__main__&#39;:
       <tags>
         <tag>函数（function）</tag>
         <tag>封装</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
-    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
-    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
-<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
-<span id="more"></span>
-
-<p>由上面的提示的信息：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
-
-<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>将</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
-
-<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
-<p>修改后的代码片段为：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
-]]></content>
-      <categories>
-        <category>BUG 修理铺</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>交互模式</tag>
-        <tag>编码</tag>
       </tags>
   </entry>
   <entry>
@@ -949,6 +917,53 @@ if __name__==&#39;__main__&#39;:
         <tag>GitHub</tag>
         <tag>npm</tag>
         <tag>JavaScript</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>就是一篇随笔随笔</title>
+    <url>/2020/12/22/%E5%B0%B1%E6%98%AF%E4%B8%80%E7%AF%87%E9%9A%8F%E7%AC%94%E9%9A%8F%E7%AC%94/</url>
+    <content><![CDATA[<p>兴许若干年后，Linux和Windows一样不可替代吧。:)</p>
+<p>2020注定是一个不平凡而又平凡的甲子年，Hang In There！！</p>
+<p><img src="https://img-blog.csdnimg.cn/20201218081104595.jpg#pic_center" alt="logo"></p>
+]]></content>
+      <categories>
+        <category>随笔</category>
+      </categories>
+      <tags>
+        <tag>Windows</tag>
+        <tag>Linux</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
+    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
+    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
+<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
+<span id="more"></span>
+
+<p>由上面的提示的信息：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+
+<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>将</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
+
+<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
+<p>修改后的代码片段为：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
+]]></content>
+      <categories>
+        <category>BUG 修理铺</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>交互模式</tag>
+        <tag>编码</tag>
       </tags>
   </entry>
   <entry>
@@ -1046,21 +1061,6 @@ Sorry, user nemo is not allowed to execute &#39;/bin/date&#39; as root on butter
         <tag>Hexo</tag>
         <tag>MarkdownPro2</tag>
         <tag>LinuxShell</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>就是一篇随笔随笔</title>
-    <url>/2020/12/22/%E5%B0%B1%E6%98%AF%E4%B8%80%E7%AF%87%E9%9A%8F%E7%AC%94%E9%9A%8F%E7%AC%94/</url>
-    <content><![CDATA[<p>兴许若干年后，Linux和Windows一样不可替代吧。:)</p>
-<p>2020注定是一个不平凡而又平凡的甲子年，Hang In There！！</p>
-<p><img src="https://img-blog.csdnimg.cn/20201218081104595.jpg#pic_center" alt="logo"></p>
-]]></content>
-      <categories>
-        <category>随笔</category>
-      </categories>
-      <tags>
-        <tag>Windows</tag>
-        <tag>Linux</tag>
       </tags>
   </entry>
   <entry>

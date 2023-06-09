@@ -103,30 +103,6 @@ conda info list
       </tags>
   </entry>
   <entry>
-    <title>C语言的HelloWorld</title>
-    <url>/2021/06/27/C%E8%AF%AD%E8%A8%80%E7%9A%84HelloWorld/</url>
-    <content><![CDATA[<p>本渣从 C 语言起步，多年来接触的编程语言也有一些了，数年前开始接触Python，可以说和 C 语言形成一个鲜明的对比了。不管是 Python 还是 C 语言，个有特点，熟悉并适应其规则就好。本渣想说的是“基础”是任何一门语言的重中之重，不能异想天开，想当然，以后有时间也来回顾回顾 C 语言的基础经典，今天就来个世纪经典：Hello C World!!!</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">#include &quot;stdio.h&quot;</span><br><span class="line"></span><br><span class="line">int main()&#123;</span><br><span class="line">    printf(&quot;Hello C World!!!&quot;);</span><br><span class="line">    return 0;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
-<p>以上代码是其中一种形式，还有其他种吗？在评论区贴上来吧！！！来吧，不要以为其简单的不值一提哈，来，加入吧。</p>
-]]></content>
-      <categories>
-        <category>C/C++</category>
-      </categories>
-      <tags>
-        <tag>Helloworld</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>GitHub博客调试中</title>
-    <url>/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/</url>
-    <content><![CDATA[<p>加油啊，让技术无国界，让政治在技术中无所作为。</p>
-]]></content>
-      <tags>
-        <tag>Python</tag>
-        <tag>Basics</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>C语言实现Server-Client</title>
     <url>/2020/12/20/C%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0Server-Client/</url>
     <content><![CDATA[<p>利用C语言实现客户端浏览器访问服务器和服务器与客户端交互两个场景。</p>
@@ -160,6 +136,30 @@ conda info list
         <tag>C/C++</tag>
         <tag>Server-Client</tag>
         <tag>Server-Browser</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>C语言的HelloWorld</title>
+    <url>/2021/06/27/C%E8%AF%AD%E8%A8%80%E7%9A%84HelloWorld/</url>
+    <content><![CDATA[<p>本渣从 C 语言起步，多年来接触的编程语言也有一些了，数年前开始接触Python，可以说和 C 语言形成一个鲜明的对比了。不管是 Python 还是 C 语言，个有特点，熟悉并适应其规则就好。本渣想说的是“基础”是任何一门语言的重中之重，不能异想天开，想当然，以后有时间也来回顾回顾 C 语言的基础经典，今天就来个世纪经典：Hello C World!!!</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">#include &quot;stdio.h&quot;</span><br><span class="line"></span><br><span class="line">int main()&#123;</span><br><span class="line">    printf(&quot;Hello C World!!!&quot;);</span><br><span class="line">    return 0;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+<p>以上代码是其中一种形式，还有其他种吗？在评论区贴上来吧！！！来吧，不要以为其简单的不值一提哈，来，加入吧。</p>
+]]></content>
+      <categories>
+        <category>C/C++</category>
+      </categories>
+      <tags>
+        <tag>Helloworld</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>GitHub博客调试中</title>
+    <url>/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/</url>
+    <content><![CDATA[<p>加油啊，让技术无国界，让政治在技术中无所作为。</p>
+]]></content>
+      <tags>
+        <tag>Python</tag>
+        <tag>Basics</tag>
       </tags>
   </entry>
   <entry>
@@ -386,38 +386,6 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>Python 基础知识“切片”回顾</title>
-    <url>/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/</url>
-    <content><![CDATA[<p>好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。</p>
-<h3 id="运算符"><a href="#运算符" class="headerlink" title="运算符"></a>运算符</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a,b,c=20,5,4</span><br><span class="line">print(a-a*b/a//c)</span><br></pre></td></tr></table></figure>
-<p>以上代码快输出结果是什么？</p>
-<p>请在评论区给出结果进行评论。<br>具体做法是不是不用我在说拉呢？<br>直接点击博文主题下方的“valine”，或者点击博文标题，在文末位置就会看到啦！！！<br>哈哈哈，快来参与吧。</p>
-]]></content>
-      <categories>
-        <category>Python</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>运算符</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>Python基础小酌</title>
-    <url>/2021/06/27/Python%E5%9F%BA%E7%A1%80%E5%B0%8F%E9%85%8C/</url>
-    <content><![CDATA[<p>Python 变量存储很有意思。</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a=(&quot;p&quot;*2)*3</span><br><span class="line">b=(&quot;p&quot;*3)*2</span><br><span class="line">print(a==b)</span><br></pre></td></tr></table></figure>
-<p>以上代码输出什么呢？</p>
-<p>欢迎在评论区回复答案。</p>
-]]></content>
-      <categories>
-        <category>Python</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>变量</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>Python实现Server-Client</title>
     <url>/2020/12/20/Python%E5%AE%9E%E7%8E%B0Server-Client/</url>
     <content><![CDATA[<p>为了尽快的把上一篇提出的问题展示出来，翻看了Python的文档，然后实现一番，果然在代码量上远远少于C语言，更加的形象，判若一个chat！好吧，附上代码和实验截图，一睹为快吧！</p>
@@ -450,6 +418,22 @@ hexo g -d
       </tags>
   </entry>
   <entry>
+    <title>Python 基础知识“切片”回顾</title>
+    <url>/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/</url>
+    <content><![CDATA[<p>好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。</p>
+<h3 id="运算符"><a href="#运算符" class="headerlink" title="运算符"></a>运算符</h3><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a,b,c=20,5,4</span><br><span class="line">print(a-a*b/a//c)</span><br></pre></td></tr></table></figure>
+<p>以上代码快输出结果是什么？</p>
+<p>请在评论区给出结果进行评论。<br>具体做法是不是不用我在说拉呢？<br>直接点击博文主题下方的“valine”，或者点击博文标题，在文末位置就会看到啦！！！<br>哈哈哈，快来参与吧。</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>运算符</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>The &#39;net use&#39; command in Windows</title>
     <url>/2022/10/09/The-net-use-command-in-Windows-md/</url>
     <content><![CDATA[<h2 id="net-use-command"><a href="#net-use-command" class="headerlink" title="net use command"></a>net use command</h2><figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">C:\Users\zeerr&gt;net use /help</span><br></pre></td></tr></table></figure>
@@ -464,6 +448,22 @@ hexo g -d
       </categories>
       <tags>
         <tag>net use</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Python基础小酌</title>
+    <url>/2021/06/27/Python%E5%9F%BA%E7%A1%80%E5%B0%8F%E9%85%8C/</url>
+    <content><![CDATA[<p>Python 变量存储很有意思。</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">a=(&quot;p&quot;*2)*3</span><br><span class="line">b=(&quot;p&quot;*3)*2</span><br><span class="line">print(a==b)</span><br></pre></td></tr></table></figure>
+<p>以上代码输出什么呢？</p>
+<p>欢迎在评论区回复答案。</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>变量</tag>
       </tags>
   </entry>
   <entry>
@@ -634,32 +634,6 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>/2023/06/01/hello-world/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<span id="more"></span>
-
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>VMware 安装 gentoo Linux</title>
     <url>/2021/10/26/VMware-%E5%AE%89%E8%A3%85-gentoo-Linux/</url>
     <content><![CDATA[<p>gentoo 比起 Arch Linux 安装貌似难了些，整个过程需要编译，自然就费时间和系统资源了。来吧，为了写出通俗易懂的文字，亲自实测记录。</p>
@@ -773,17 +747,29 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>range()函数</title>
-    <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
-    <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
+    <title>Hello World</title>
+    <url>/2023/06/01/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<span id="more"></span>
 
-<p>以上代码的输出是什么呢？</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
 ]]></content>
       <categories>
-        <category>Python</category>
+        <category>Hexo</category>
       </categories>
       <tags>
-        <tag>range()</tag>
+        <tag>Hexo</tag>
       </tags>
   </entry>
   <entry>
@@ -807,6 +793,20 @@ hexo g -d
       </categories>
       <tags>
         <tag>tired</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>range()函数</title>
+    <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
+    <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
+
+<p>以上代码的输出是什么呢？</p>
+]]></content>
+      <categories>
+        <category>Python</category>
+      </categories>
+      <tags>
+        <tag>range()</tag>
       </tags>
   </entry>
   <entry>
@@ -920,38 +920,6 @@ if __name__==&#39;__main__&#39;:
       </tags>
   </entry>
   <entry>
-    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
-    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
-    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
-<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
-<span id="more"></span>
-
-<p>由上面的提示的信息：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
-
-<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>将</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
-
-<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
-<p>修改后的代码片段为：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
-]]></content>
-      <categories>
-        <category>BUG 修理铺</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>交互模式</tag>
-        <tag>编码</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>如何使用sudo命令在Linux中部署超级用户权限（恢复）</title>
     <url>/2018/12/02/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8-sudo-%E5%91%BD%E4%BB%A4%E5%9C%A8-Linux-%E4%B8%AD%E9%83%A8%E7%BD%B2%E8%B6%85%E7%BA%A7%E7%94%A8%E6%88%B7%E6%9D%83%E9%99%90-2018-12-02/</url>
     <content><![CDATA[<p><strong>sudo</strong> 命令在你想要使用超级权限运行一条临时的命令时非常方便，但是当它不能做到你期望的所有事的时候，你也会遇到一些麻烦。比如说你想在某些日志文件结尾添加一些重要的信息，你可能会尝试这样做：  </p>
@@ -1046,6 +1014,38 @@ Sorry, user nemo is not allowed to execute &#39;/bin/date&#39; as root on butter
         <tag>Hexo</tag>
         <tag>MarkdownPro2</tag>
         <tag>LinuxShell</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
+    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
+    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
+<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
+<span id="more"></span>
+
+<p>由上面的提示的信息：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+
+<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>将</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
+
+<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
+<p>修改后的代码片段为：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
+]]></content>
+      <categories>
+        <category>BUG 修理铺</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>交互模式</tag>
+        <tag>编码</tag>
       </tags>
   </entry>
   <entry>

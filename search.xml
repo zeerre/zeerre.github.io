@@ -103,6 +103,30 @@ conda info list
       </tags>
   </entry>
   <entry>
+    <title>C语言的HelloWorld</title>
+    <url>/2021/06/27/C%E8%AF%AD%E8%A8%80%E7%9A%84HelloWorld/</url>
+    <content><![CDATA[<p>本渣从 C 语言起步，多年来接触的编程语言也有一些了，数年前开始接触Python，可以说和 C 语言形成一个鲜明的对比了。不管是 Python 还是 C 语言，个有特点，熟悉并适应其规则就好。本渣想说的是“基础”是任何一门语言的重中之重，不能异想天开，想当然，以后有时间也来回顾回顾 C 语言的基础经典，今天就来个世纪经典：Hello C World!!!</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">#include &quot;stdio.h&quot;</span><br><span class="line"></span><br><span class="line">int main()&#123;</span><br><span class="line">    printf(&quot;Hello C World!!!&quot;);</span><br><span class="line">    return 0;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
+<p>以上代码是其中一种形式，还有其他种吗？在评论区贴上来吧！！！来吧，不要以为其简单的不值一提哈，来，加入吧。</p>
+]]></content>
+      <categories>
+        <category>C/C++</category>
+      </categories>
+      <tags>
+        <tag>Helloworld</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>GitHub博客调试中</title>
+    <url>/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/</url>
+    <content><![CDATA[<p>加油啊，让技术无国界，让政治在技术中无所作为。</p>
+]]></content>
+      <tags>
+        <tag>Python</tag>
+        <tag>Basics</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>C语言实现Server-Client</title>
     <url>/2020/12/20/C%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0Server-Client/</url>
     <content><![CDATA[<p>利用C语言实现客户端浏览器访问服务器和服务器与客户端交互两个场景。</p>
@@ -136,30 +160,6 @@ conda info list
         <tag>C/C++</tag>
         <tag>Server-Client</tag>
         <tag>Server-Browser</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>C语言的HelloWorld</title>
-    <url>/2021/06/27/C%E8%AF%AD%E8%A8%80%E7%9A%84HelloWorld/</url>
-    <content><![CDATA[<p>本渣从 C 语言起步，多年来接触的编程语言也有一些了，数年前开始接触Python，可以说和 C 语言形成一个鲜明的对比了。不管是 Python 还是 C 语言，个有特点，熟悉并适应其规则就好。本渣想说的是“基础”是任何一门语言的重中之重，不能异想天开，想当然，以后有时间也来回顾回顾 C 语言的基础经典，今天就来个世纪经典：Hello C World!!!</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">#include &quot;stdio.h&quot;</span><br><span class="line"></span><br><span class="line">int main()&#123;</span><br><span class="line">    printf(&quot;Hello C World!!!&quot;);</span><br><span class="line">    return 0;</span><br><span class="line">    &#125;</span><br></pre></td></tr></table></figure>
-<p>以上代码是其中一种形式，还有其他种吗？在评论区贴上来吧！！！来吧，不要以为其简单的不值一提哈，来，加入吧。</p>
-]]></content>
-      <categories>
-        <category>C/C++</category>
-      </categories>
-      <tags>
-        <tag>Helloworld</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>GitHub博客调试中</title>
-    <url>/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/</url>
-    <content><![CDATA[<p>加油啊，让技术无国界，让政治在技术中无所作为。</p>
-]]></content>
-      <tags>
-        <tag>Python</tag>
-        <tag>Basics</tag>
       </tags>
   </entry>
   <entry>
@@ -288,30 +288,6 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>PS去除图片上的文字</title>
-    <url>/2020/12/18/PS%E5%8E%BB%E9%99%A4%E5%9B%BE%E7%89%87%E4%B8%8A%E7%9A%84%E6%96%87%E5%AD%97/</url>
-    <content><![CDATA[<p>研究操作系统原理未必不需要Photoshop处理图片，碎片化的记录一下吧，也是当做练练文笔了。今天研究H神的时候做一个博文的logo时，需要一张图片，从网上找到了一张图片，发现有网站的水印logo，要去掉它，操作如下：</p>
-<span id="more"></span>
-<p>看图操作吧，打开要编辑的图片，右上角有 <em>7788.com</em> 水印，</p>
-<p><img src="https://img-blog.csdnimg.cn/20201218085937576.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="open"></p>
-<p>点选 <strong>选择工具</strong>，将水印框选，</p>
-<p><img src="https://img-blog.csdnimg.cn/20201218091628681.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70#pic_center" alt="select"></p>
-<p>然后选择 <strong>编辑</strong> 菜单中的 <strong>填充</strong>命令，</p>
-<p><img src="https://img-blog.csdnimg.cn/20201218085937623.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="fill"></p>
-<p>在弹出的 <strong>填充</strong> 对话框 <strong>内容</strong> 选项中选择 <strong>内容识别</strong>，</p>
-<p><img src="https://img-blog.csdnimg.cn/20201218085937598.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="identify1"></p>
-<p><img src="https://img-blog.csdnimg.cn/20201218085937589.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="identify2"></p>
-<p>然后点击 <strong>确定</strong>，就把水印去掉啦！</p>
-<p><img src="https://img-blog.csdnimg.cn/20201218085937572.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="complete"></p>
-]]></content>
-      <categories>
-        <category>操作技巧</category>
-      </categories>
-      <tags>
-        <tag>Photoshop</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>MSYS2配置总结（恢复）</title>
     <url>/2020/04/11/MSYS2%E9%85%8D%E7%BD%AE%E6%80%BB%E7%BB%93-2020-04-11/</url>
     <content><![CDATA[<p><a href="http://www.msys2.org/">MSYS2下载：</a><br>MSYS2是什么？MSYS2 （Minimal SYStem 2） 是一个MSYS的独立改写版本，主要用于 shell 命令行开发环境。同时它也是一个在Cygwin （POSIX 兼容性层） 和 MinGW-w64（从”MinGW-生成”）基础上产生的，追求更好的互操作性的 Windows 软件。MSYS2 是MSYS的一个升级版,准确的说是集成了pacman和Mingw-w64的Cygwin升级版, 提供了bash shell等linux环境、版本控制软件（git&#x2F;hg）和MinGW-w64 工具链。与MSYS最大的区别是移植了 Arch Linux的软件包管理系统 Pacman(其实是与Cygwin的区别)。</p>
@@ -383,6 +359,30 @@ hexo g -d
         <tag>MSYS2</tag>
         <tag>Python3</tag>
         <tag>MarkdownPro2</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>PS去除图片上的文字</title>
+    <url>/2020/12/18/PS%E5%8E%BB%E9%99%A4%E5%9B%BE%E7%89%87%E4%B8%8A%E7%9A%84%E6%96%87%E5%AD%97/</url>
+    <content><![CDATA[<p>研究操作系统原理未必不需要Photoshop处理图片，碎片化的记录一下吧，也是当做练练文笔了。今天研究H神的时候做一个博文的logo时，需要一张图片，从网上找到了一张图片，发现有网站的水印logo，要去掉它，操作如下：</p>
+<span id="more"></span>
+<p>看图操作吧，打开要编辑的图片，右上角有 <em>7788.com</em> 水印，</p>
+<p><img src="https://img-blog.csdnimg.cn/20201218085937576.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="open"></p>
+<p>点选 <strong>选择工具</strong>，将水印框选，</p>
+<p><img src="https://img-blog.csdnimg.cn/20201218091628681.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70#pic_center" alt="select"></p>
+<p>然后选择 <strong>编辑</strong> 菜单中的 <strong>填充</strong>命令，</p>
+<p><img src="https://img-blog.csdnimg.cn/20201218085937623.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="fill"></p>
+<p>在弹出的 <strong>填充</strong> 对话框 <strong>内容</strong> 选项中选择 <strong>内容识别</strong>，</p>
+<p><img src="https://img-blog.csdnimg.cn/20201218085937598.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="identify1"></p>
+<p><img src="https://img-blog.csdnimg.cn/20201218085937589.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="identify2"></p>
+<p>然后点击 <strong>确定</strong>，就把水印去掉啦！</p>
+<p><img src="https://img-blog.csdnimg.cn/20201218085937572.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3N0ZXZlbl96ZGc5ODg=,size_16,color_FFFFFF,t_70" alt="complete"></p>
+]]></content>
+      <categories>
+        <category>操作技巧</category>
+      </categories>
+      <tags>
+        <tag>Photoshop</tag>
       </tags>
   </entry>
   <entry>
@@ -634,6 +634,32 @@ hexo g -d
       </tags>
   </entry>
   <entry>
+    <title>Hello World</title>
+    <url>/2023/06/01/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<span id="more"></span>
+
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+      <categories>
+        <category>Hexo</category>
+      </categories>
+      <tags>
+        <tag>Hexo</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>VMware 安装 gentoo Linux</title>
     <url>/2021/10/26/VMware-%E5%AE%89%E8%A3%85-gentoo-Linux/</url>
     <content><![CDATA[<p>gentoo 比起 Arch Linux 安装貌似难了些，整个过程需要编译，自然就费时间和系统资源了。来吧，为了写出通俗易懂的文字，亲自实测记录。</p>
@@ -747,32 +773,6 @@ hexo g -d
       </tags>
   </entry>
   <entry>
-    <title>Hello World</title>
-    <url>/2023/06/01/hello-world/</url>
-    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<span id="more"></span>
-
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-]]></content>
-      <categories>
-        <category>Hexo</category>
-      </categories>
-      <tags>
-        <tag>Hexo</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>range()函数</title>
     <url>/2021/06/27/range%E5%87%BD%E6%95%B0/</url>
     <content><![CDATA[<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for i in range(1,10,11):</span><br><span class="line">    print(i)</span><br></pre></td></tr></table></figure>
@@ -862,38 +862,6 @@ if __name__==&#39;__main__&#39;:
       </tags>
   </entry>
   <entry>
-    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
-    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
-    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
-<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
-<span id="more"></span>
-
-<p>由上面的提示的信息：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
-
-<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>将</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
-
-<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
-<p>修改后的代码片段为：</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
-<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
-]]></content>
-      <categories>
-        <category>BUG 修理铺</category>
-      </categories>
-      <tags>
-        <tag>Python</tag>
-        <tag>交互模式</tag>
-        <tag>编码</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>利用Win10+Node.js+Git+Hexo在GitHub快速部署博客（恢复）</title>
     <url>/2018/12/01/%E5%88%A9%E7%94%A8Win10-Node-js-Git-Hexo%E5%9C%A8GitHub%E5%BF%AB%E9%80%9F%E9%83%A8%E7%BD%B2%E5%8D%9A%E5%AE%A2-2018-12-01/</url>
     <content><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>博客，仅音译，英文名为Blogger,为Web Log的混成词。它的正式名称为网络日记；又音译为部落格或部落阁等。博客是继MSN.BBS.ICQ之后出现的第4种网络交流方式，现已受到大家的欢迎，是网络时代的个人“读者文摘”，是以超级链接为武器的网络日记，它代表着新的生活、工作和学习方式。许多博客专注在特定的课题上提供评论或新闻，其他则被作为比较个人的日记。一个典型的博客结合了文字、图像、其他博客或网站的链接及其它与主题相关的媒体，能够让读者以互动的方式留下意见，是许多博客的重要要素。大部分的博客内容以文字为主，仍有一些博客专注在IT、艺术、摄影、视频、音乐、播客等各种主题。博客是社会媒体网络的一部分。比较著名的有Facebook、新浪、网易等。当下网络如此发达，你不想用有一个自己的博客吗？如果你想要具有一个自己的博客，并且自行定制自己的博客，需要怎么做呢？今天我就以他人受之渔受有缘人。</p>
@@ -949,6 +917,38 @@ if __name__==&#39;__main__&#39;:
         <tag>GitHub</tag>
         <tag>npm</tag>
         <tag>JavaScript</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>启动python交互模式提示&#39;UnicodeDecodeError&#39;错误的解决办法</title>
+    <url>/2021/11/11/%E5%90%AF%E5%8A%A8python%E4%BA%A4%E4%BA%92%E6%A8%A1%E5%BC%8F%E6%8F%90%E7%A4%BA-UnicodeDecodeError-%E9%94%99%E8%AF%AF%E7%9A%84%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</url>
+    <content><![CDATA[<p>今天启动 python 交互模式的时候，突然有一大段代码提示信息，似乎和以前有很大区别，仔细一看:</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">(base) C:\WINDOWS\system32&gt;python</span><br><span class="line">Python 3.8.12 (default, Oct 12 2021, 03:01:40) [MSC v.1916 64 bit (AMD64)] :: Anaconda, Inc. on win32</span><br><span class="line">Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;license&quot; for more information.</span><br><span class="line">Failed calling sys.__interactivehook__</span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">File &quot;C:\Anaconda3\lib\site.py&quot;, line 440, in register_readline</span><br><span class="line">    readline.read_history_file(history)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\rlmain.py&quot;, line 165, in read_history_file</span><br><span class="line">    self.mode._history.read_history_file(filename)</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">UnicodeDecodeError: &#x27;gbk&#x27; codec can&#x27;t decode byte 0x89 in position 26: illegal multibyte sequence</span><br></pre></td></tr></table></figure>
+<p><em><strong>UnicodeDecodeError</strong></em>, Unicode 编码错误。</p>
+<span id="more"></span>
+
+<p>由上面的提示的信息：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">...</span><br><span class="line">File &quot;C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py&quot;, line 82, in read_history_file</span><br><span class="line">    for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">...</span><br></pre></td></tr></table></figure>
+
+<p>利用脚本编辑器打开 <strong>C:\Anaconda3\lib\site-packages\pyreadline\lineeditor\history.py</strong> 文件，找到82行所在的代码片段：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>将</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">for line in open(filename,&#x27;r&#x27;):</span><br></pre></td></tr></table></figure>
+
+<p>中 <code>open(filename,&#39;r&#39;)</code> 修改为： <code>open(filename,&#39;r&#39;,encoding=&#39;utf-8&#39;)</code>。</p>
+<p>修改后的代码片段为：</p>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">def read_history_file(self, filename=None): </span><br><span class="line">    &#x27;&#x27;&#x27;Load a readline history file.&#x27;&#x27;&#x27;</span><br><span class="line">    if filename is None:</span><br><span class="line">        filename = self.history_filename</span><br><span class="line">    try:</span><br><span class="line">        for line in open(filename, &#x27;r&#x27;,encoding=&#x27;utf-8&#x27;):</span><br><span class="line">            self.add_history(lineobj.ReadLineTextBuffer(ensure_unicode(line.rstrip())))</span><br><span class="line">    except IOError:</span><br><span class="line">        self.history = []</span><br><span class="line">        self.history_cursor = 0    </span><br><span class="line"></span><br></pre></td></tr></table></figure>
+
+<p>然后就没有然后了，正常显示如初了。遇到这个问题的伙伴们，去试试吧。</p>
+]]></content>
+      <categories>
+        <category>BUG 修理铺</category>
+      </categories>
+      <tags>
+        <tag>Python</tag>
+        <tag>交互模式</tag>
+        <tag>编码</tag>
       </tags>
   </entry>
   <entry>
@@ -1049,19 +1049,6 @@ Sorry, user nemo is not allowed to execute &#39;/bin/date&#39; as root on butter
       </tags>
   </entry>
   <entry>
-    <title>随笔-秋</title>
-    <url>/2021/11/14/%E9%9A%8F%E7%AC%94-%E7%A7%8B/</url>
-    <content><![CDATA[<h2 id="落日余晖-共克时坚"><a href="#落日余晖-共克时坚" class="headerlink" title="落日余晖 共克时坚"></a>落日余晖 共克时坚</h2><p><img src="/img/autumn.jpg" alt="落日"></p>
-]]></content>
-      <categories>
-        <category>随笔</category>
-      </categories>
-      <tags>
-        <tag>图床测试</tag>
-        <tag>共克时艰</tag>
-      </tags>
-  </entry>
-  <entry>
     <title>就是一篇随笔随笔</title>
     <url>/2020/12/22/%E5%B0%B1%E6%98%AF%E4%B8%80%E7%AF%87%E9%9A%8F%E7%AC%94%E9%9A%8F%E7%AC%94/</url>
     <content><![CDATA[<p>兴许若干年后，Linux和Windows一样不可替代吧。:)</p>
@@ -1074,6 +1061,19 @@ Sorry, user nemo is not allowed to execute &#39;/bin/date&#39; as root on butter
       <tags>
         <tag>Windows</tag>
         <tag>Linux</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>随笔-秋</title>
+    <url>/2021/11/14/%E9%9A%8F%E7%AC%94-%E7%A7%8B/</url>
+    <content><![CDATA[<h2 id="落日余晖-共克时坚"><a href="#落日余晖-共克时坚" class="headerlink" title="落日余晖 共克时坚"></a>落日余晖 共克时坚</h2><p><img src="/img/autumn.jpg" alt="落日"></p>
+]]></content>
+      <categories>
+        <category>随笔</category>
+      </categories>
+      <tags>
+        <tag>图床测试</tag>
+        <tag>共克时艰</tag>
       </tags>
   </entry>
   <entry>

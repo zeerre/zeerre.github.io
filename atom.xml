@@ -6,7 +6,7 @@
   <link href="https://zeerre.github.io/atom.xml" rel="self"/>
   
   <link href="https://zeerre.github.io/"/>
-  <updated>2023-06-09T12:46:42.093Z</updated>
+  <updated>2027-01-02T02:16:03.672Z</updated>
   <id>https://zeerre.github.io/</id>
   
   <author>
@@ -15,6 +15,57 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>Homeblog</title>
+    <link href="https://zeerre.github.io/2027/01/02/Homeblog/"/>
+    <id>https://zeerre.github.io/2027/01/02/Homeblog/</id>
+    <published>2027-01-02T02:14:45.000Z</published>
+    <updated>2027-01-02T02:16:03.672Z</updated>
+    
+    <content type="html"><![CDATA[<p>Test！！</p><p>Success！！！</p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;p&gt;Test！！&lt;/p&gt;
+&lt;p&gt;Success！！！&lt;/p&gt;
+</summary>
+      
+    
+    
+    
+    <category term="杂货铺" scheme="https://zeerre.github.io/categories/%E6%9D%82%E8%B4%A7%E9%93%BA/"/>
+    
+    
+    <category term="Homeblog" scheme="https://zeerre.github.io/tags/Homeblog/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GoBack</title>
+    <link href="https://zeerre.github.io/2026/12/29/GoBack/"/>
+    <id>https://zeerre.github.io/2026/12/29/GoBack/</id>
+    <published>2026-12-29T07:51:27.000Z</published>
+    <updated>2027-01-02T02:13:38.775Z</updated>
+    
+    <content type="html"><![CDATA[<p>GoBack！！！</p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;p&gt;GoBack！！！&lt;/p&gt;
+</summary>
+      
+    
+    
+    
+    <category term="杂货铺" scheme="https://zeerre.github.io/categories/%E6%9D%82%E8%B4%A7%E9%93%BA/"/>
+    
+    
+    <category term="GoBack" scheme="https://zeerre.github.io/tags/GoBack/"/>
+    
+  </entry>
   
   <entry>
     <title>Hello World</title>
@@ -448,58 +499,6 @@
     <category term="Python" scheme="https://zeerre.github.io/tags/Python/"/>
     
     <category term="变量" scheme="https://zeerre.github.io/tags/%E5%8F%98%E9%87%8F/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Python 基础知识“切片”回顾</title>
-    <link href="https://zeerre.github.io/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/"/>
-    <id>https://zeerre.github.io/2021/06/26/Python-%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86%E2%80%9C%E5%88%87%E7%89%87%E2%80%9D%E5%9B%9E%E9%A1%BE/</id>
-    <published>2021-06-26T01:30:42.000Z</published>
-    <updated>2023-06-09T12:08:32.463Z</updated>
-    
-    <content type="html"><![CDATA[<p>好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。</p><h3 id="运算符"><a href="#运算符" class="headerlink" title="运算符"></a>运算符</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">a,b,c=20,5,4</span><br><span class="line">print(a-a*b/a//c)</span><br></pre></td></tr></table></figure><p>以上代码快输出结果是什么？</p><p>请在评论区给出结果进行评论。<br>具体做法是不是不用我在说拉呢？<br>直接点击博文主题下方的“valine”，或者点击博文标题，在文末位置就会看到啦！！！<br>哈哈哈，快来参与吧。</p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;p&gt;好久没来写写了，写写python的基础–运算符，回顾也好巩固也好，还是需要注重基础的。&lt;/p&gt;
-&lt;h3 id=&quot;运算符&quot;&gt;&lt;a href=&quot;#运算符&quot; class=&quot;headerlink&quot; title=&quot;运算符&quot;&gt;&lt;/a&gt;运算符&lt;/h3&gt;&lt;figure class=&quot;hig</summary>
-      
-    
-    
-    
-    <category term="Python" scheme="https://zeerre.github.io/categories/Python/"/>
-    
-    
-    <category term="Python" scheme="https://zeerre.github.io/tags/Python/"/>
-    
-    <category term="运算符" scheme="https://zeerre.github.io/tags/%E8%BF%90%E7%AE%97%E7%AC%A6/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>GitHub博客调试中</title>
-    <link href="https://zeerre.github.io/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/"/>
-    <id>https://zeerre.github.io/2021/04/11/GitHub%E5%8D%9A%E5%AE%A2%E8%B0%83%E8%AF%95%E4%B8%AD/</id>
-    <published>2021-04-11T11:17:01.000Z</published>
-    <updated>2023-06-09T12:08:32.463Z</updated>
-    
-    <content type="html"><![CDATA[<p>加油啊，让技术无国界，让政治在技术中无所作为。</p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;p&gt;加油啊，让技术无国界，让政治在技术中无所作为。&lt;/p&gt;
-</summary>
-      
-    
-    
-    
-    
-    <category term="Python" scheme="https://zeerre.github.io/tags/Python/"/>
-    
-    <category term="Basics" scheme="https://zeerre.github.io/tags/Basics/"/>
     
   </entry>
   
